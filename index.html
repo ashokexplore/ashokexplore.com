@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Ashok Kumar Venkatesan · Principal Solution Architect</title>
-<meta name="description" content="Ashok Kumar Venkatesan: Principal Solution Architect for cloud, data and AI modernization. 20+ years from IBM i (RPGLE, COBOL, DB2) to Azure, GCP, Kafka and agentic AI. Case studies with architecture diagrams.">
+<title>Ashok Kumar Venkatesan · Application Solution Architect</title>
+<meta name="description" content="Ashok Kumar Venkatesan: Application Solution Architect for cloud, data and AI modernization. 20+ years from IBM i (RPGLE, COBOL, DB2) to Azure, GCP, Kafka and agentic AI. Case studies with architecture diagrams.">
 <link rel="canonical" href="https://ashokexplore.com/">
-<meta property="og:title" content="Ashok Kumar Venkatesan · Principal Solution Architect">
+<meta property="og:title" content="Ashok Kumar Venkatesan · Application Solution Architect">
 <meta property="og:description" content="From green screen to GenAI: 20+ years modernizing enterprise systems, from IBM i to Azure, GCP, real-time streaming and agentic AI.">
 <meta property="og:type" content="profile">
 <meta property="og:url" content="https://ashokexplore.com/">
@@ -18,7 +18,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Person","name":"Ashok Kumar Venkatesan","alternateName":"Ashok Kumar V","jobTitle":"Principal Solution Architect","image":"https://ashokexplore.com/img/ashok.jpg","url":"https://ashokexplore.com/","address":{"@type":"PostalAddress","addressLocality":"Phoenix","addressRegion":"AZ","addressCountry":"US"},"alumniOf":"University of Madras","knowsAbout":["Solution Architecture","IBM i","RPGLE","Microsoft Azure","Google Cloud Platform","Kafka","Generative AI","Agentic AI"],"sameAs":["https://www.linkedin.com/in/ashokkumar1983/","https://github.com/ashokexplore"]}
+{"@context":"https://schema.org","@type":"Person","name":"Ashok Kumar Venkatesan","alternateName":"Ashok Kumar V","jobTitle":"Application Solution Architect","image":"https://ashokexplore.com/img/ashok.jpg","url":"https://ashokexplore.com/","address":{"@type":"PostalAddress","addressLocality":"Phoenix","addressRegion":"AZ","addressCountry":"US"},"alumniOf":"University of Madras","knowsAbout":["Solution Architecture","IBM i","RPGLE","Microsoft Azure","Google Cloud Platform","Kafka","Generative AI","Agentic AI"],"sameAs":["https://www.linkedin.com/in/ashokkumar1983/","https://github.com/ashokexplore"]}
 </script>
 <style>
 :root{
@@ -64,7 +64,7 @@ header.nav{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--b
 @keyframes pulse{70%,100%{box-shadow:0 0 0 8px transparent}}
 .hero-grid{position:relative;z-index:1;display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
 @media(max-width:980px){.hero-grid{grid-template-columns:1fr}}
-h1{font-family:var(--head);font-size:clamp(40px,5.6vw,68px);line-height:1.02;letter-spacing:-.035em;margin:0 0 14px;font-weight:700}
+h1{font-family:var(--head);font-size:clamp(56px,8vw,104px);line-height:1.02;letter-spacing:-.035em;margin:0 0 14px;font-weight:700}
 .grad{background:linear-gradient(90deg,var(--cyan),var(--violet));-webkit-background-clip:text;background-clip:text;color:transparent}
 .role{font-family:var(--head);font-size:clamp(18px,2.1vw,23px);font-weight:600;color:var(--text);margin:0 0 20px;letter-spacing:-.01em}
 .role span{color:var(--muted);font-weight:500}
@@ -217,8 +217,40 @@ h2{font-family:var(--head);font-size:clamp(30px,4vw,44px);letter-spacing:-.03em;
 
 /* Products */
 .prods{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:16px}
-.prod{display:flex;flex-direction:column;padding:20px;border-radius:14px;border:1px solid var(--line);background:var(--card);transition:border-color .2s,transform .2s}
+.prod{display:flex;flex-direction:column;padding:0;overflow:hidden;border-radius:14px;border:1px solid var(--line);background:var(--card);transition:border-color .2s,transform .2s}
 .prod:hover{border-color:var(--c);transform:translateY(-2px)}
+.pb{display:flex;flex-direction:column;flex:1;padding:18px 20px 20px}
+.viz{height:170px;position:relative;overflow:hidden;border-bottom:1px solid var(--line);background:linear-gradient(135deg,color-mix(in srgb,var(--c) 16%,var(--bg2)),var(--bg2));display:grid;place-items:center;padding:14px}
+.viz .shot{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top left}
+.mk{width:100%;max-width:300px;border:1px solid var(--line);border-radius:10px;background:var(--bg);padding:10px;display:grid;gap:7px;font:500 10.5px var(--mono);color:var(--muted);box-shadow:0 18px 40px -24px rgba(0,0,0,.8);transition:transform .3s}
+.prod:hover .mk{transform:translateY(-3px) scale(1.02)}
+.mk .rw{display:flex;align-items:center;gap:8px;padding:5px 8px;border-radius:6px;border:1px solid var(--line);background:var(--card);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mk .rw b{font-size:9px;font-weight:700;padding:1px 6px;border-radius:999px;color:#06101f;flex-shrink:0}
+.mk .fm{display:flex;gap:5px;flex-wrap:wrap;align-items:center}
+.mk .fm span{font-size:9.5px;font-weight:700;padding:2px 7px;border-radius:5px;background:color-mix(in srgb,var(--violet) 16%,transparent);color:var(--violet)}
+.mk em{font-style:normal;color:var(--c);font-weight:700}
+.mk .mp{display:grid;grid-template-columns:1fr auto 1.4fr;gap:4px 6px;align-items:center}
+.mk .mp span{padding:3px 6px;border-radius:5px;background:var(--card);border:1px solid var(--line);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mk .kp{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
+.mk .kp div{padding:5px 7px;border-radius:6px;background:var(--card);border:1px solid var(--line);font-size:9px}
+.mk .kp b{display:block;font:700 14px var(--head);color:var(--text)}
+.mk .br{display:flex;align-items:flex-end;gap:5px;height:42px}
+.mk .br i{flex:1;border-radius:3px 3px 0 0;background:linear-gradient(180deg,var(--c),color-mix(in srgb,var(--c) 30%,transparent));transform-origin:bottom;animation:grow 1.2s ease both}
+.mk .br i:nth-child(2n){animation-delay:.1s}.mk .br i:nth-child(3n){animation-delay:.2s}
+@keyframes grow{from{transform:scaleY(.1)}}
+.mk .pl{display:flex;flex-wrap:wrap;gap:4px;align-items:center}
+.mk .pl span{padding:2px 6px;border-radius:5px;border:1px solid var(--line);background:var(--card);font-size:9.5px}
+.mk .pl span.g{border-color:var(--c);color:var(--c)}
+.mk .env{display:flex;gap:6px}
+.mk .env span{flex:1;text-align:center;padding:3px;border-radius:5px;background:color-mix(in srgb,var(--c) 14%,transparent);color:var(--c);font-weight:700}
+.mk .env span.on{background:transparent;border:1px dashed var(--c)}
+.mk .sr2{padding:6px 8px;border-radius:6px;border:1px solid var(--c);color:var(--muted)}
+.mk .spark{width:100%;height:44px;display:block}
+.viz .ba{position:absolute;inset:0;display:grid;grid-template-columns:1fr 1fr}
+.viz .ba figure{margin:0;position:relative;overflow:hidden}
+.viz .ba figure+figure{border-left:2px solid var(--bg)}
+.viz .ba img{width:100%;height:100%;object-fit:cover}
+.viz .ba figcaption{position:absolute;left:8px;bottom:8px;font:700 10px var(--mono);color:#fff;background:rgba(0,0,0,.6);padding:2px 8px;border-radius:999px}
 .prod .ph{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:8px}
 .prod h3{margin:0;font-family:var(--head);font-size:18px}
 .prod .st{font:600 10.5px var(--mono);padding:2px 8px;border-radius:999px;color:var(--c);border:1px solid color-mix(in srgb,var(--c) 45%,transparent);white-space:nowrap}
@@ -239,10 +271,19 @@ h2{font-family:var(--head);font-size:clamp(30px,4vw,44px);letter-spacing:-.03em;
 @media(max-width:900px){.creds{grid-template-columns:1fr}}
 .cgroup{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
 @media(max-width:600px){.cgroup{grid-template-columns:1fr}}
-.cert{padding:16px 18px;border-radius:12px;border:1px solid var(--line);background:var(--card)}
-.cert b{display:block;font:700 11px var(--mono);text-transform:uppercase;letter-spacing:.08em;color:var(--c);margin-bottom:6px}
-.cert span{font-size:14px;color:var(--text)}
-.edu{padding:20px;border-radius:14px;border:1px solid var(--line);background:var(--card);display:grid;gap:16px;align-content:start}
+.cert{padding:16px 18px;border-radius:14px;border:1px solid var(--line);background:var(--card);transition:border-color .2s,transform .2s}
+.cert:hover{border-color:var(--c);transform:translateY(-2px)}
+.cert .ch{display:flex;align-items:center;gap:12px;margin-bottom:10px}
+.cert .logo{width:44px;height:44px;border-radius:11px;background:#fff;display:grid;place-items:center;flex-shrink:0;box-shadow:0 8px 20px -12px rgba(0,0,0,.7)}
+.cert .logo svg{width:26px;height:26px}
+.mono-logo{font:800 12px var(--mono);color:var(--lc);letter-spacing:-.02em}
+.cert .ch b{display:block;font-family:var(--head);font-size:16px;line-height:1.2}
+.cert .ch small{font:500 11px var(--mono);color:var(--muted)}
+.cert ul{margin:0;padding:0;list-style:none;display:grid;gap:4px;font-size:13.5px;color:var(--text)}
+.cert li{display:flex;gap:8px}
+.cert li::before{content:"✓";color:var(--c);font-weight:700;flex-shrink:0}
+html.g5250 .cert .logo{background:#000;border:1px solid var(--line)}
+.edu{padding:20px;border-radius:14px;border:1px solid var(--line);background:var(--card);display:grid;gap:16px;align-content:start;align-self:start;position:sticky;top:84px}
 .edu h3{margin:0;font:700 12px var(--mono);text-transform:uppercase;letter-spacing:.1em;color:var(--dim)}
 .edu div b{display:block;font-family:var(--head);font-size:17px}
 .edu div span{font-size:13.5px;color:var(--muted)}
@@ -325,8 +366,8 @@ html.g5250 .sysline{display:block}
       </div>
       <div class="hero-grid">
         <div>
-          <h1 id="hero-name">Ashok Kumar <span class="grad">Venkatesan</span></h1>
-          <p class="role">Principal Solution Architect <span>· Cloud, Data &amp; AI Modernization</span></p>
+          <h1 id="hero-name"><span class="sr">Ashok Kumar Venkatesan</span><span aria-hidden="true">Ashok<span class="grad">.</span></span></h1>
+          <p class="role">Application Solution Architect <span>· Cloud, Data &amp; AI Modernization</span></p>
           <p class="lead">For <b>20+ years</b> I've worked on both sides of enterprise technology: almost two decades writing <b>RPGLE and COBOL on IBM i</b>, and the last decade moving those same systems to <b>Azure, GCP, real-time streaming and agentic AI</b>. I don't just draw the architecture. <b>I build it.</b></p>
           <div class="cta">
             <a class="btn primary" href="#cases">Explore case studies →</a>
@@ -490,12 +531,7 @@ html.g5250 .sysline{display:block}
         <h2 id="cred-h">Certifications &amp; education</h2>
       </div>
       <div class="creds rv">
-        <div class="cgroup">
-          <div class="cert" style="--c:var(--violet)"><b>AI</b><span>Anthropic Claude Academy: Model Context Protocol (Advanced), Claude Code 101, AI Fluency · Machine Learning, Stanford · Cisco: Introduction to Modern AI</span></div>
-          <div class="cert" style="--c:var(--blue)"><b>Cloud &amp; data</b><span>Microsoft Azure Fundamentals · Databricks: AI Agent Fundamentals, Fundamentals, Lakeflow Connect · Google Cloud Platform</span></div>
-          <div class="cert" style="--c:var(--rose)"><b>Security</b><span>Fortinet NSE 1, 2 &amp; 3 · Cisco: Cyber Threat Management, Introduction to Cybersecurity · Microsoft Security Operations</span></div>
-          <div class="cert" style="--c:var(--amber)"><b>IBM i &amp; process</b><span>BrainBench Certified: RPG, OS/400 · ITIL v3 Foundation · Microsoft 365 Copilot (MS-4018)</span></div>
-        </div>
+        <div class="cgroup"><div class="cert" style="--c:var(--violet)"><div class="ch"><div class="logo"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#D97757" d="M17.3041 3.541h-3.6718l6.696 16.918H24Zm-10.6082 0L0 20.459h3.7442l1.3693-3.5527h7.0052l1.3693 3.5528h3.7442L10.5363 3.5409Zm-.3712 10.2232 2.2914-5.9456 2.2914 5.9456Z"/></svg></div><div><b>Anthropic</b><small>Claude Academy · 2026</small></div></div><ul><li>Model Context Protocol (Advanced)</li><li>Claude Code 101</li><li>Claude Cowork</li><li>AI Fluency</li><li>Claude 101</li></ul></div><div class="cert" style="--c:var(--rose)"><div class="ch"><div class="logo"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#FF3621" d="M.95 14.184L12 20.403l9.919-5.55v2.21L12 22.662l-10.484-5.96-.565.308v.77L12 24l11.05-6.218v-4.317l-.515-.309L12 19.118l-9.867-5.653v-2.21L12 16.805l11.05-6.218V6.32l-.515-.308L12 11.974 2.647 6.681 12 1.388l7.76 4.368.668-.411v-.566L12 0 .95 6.27v.72L12 13.207l9.919-5.55v2.26L12 15.52 1.516 9.56l-.565.308Z"/></svg></div><div><b>Databricks</b><small>2026</small></div></div><ul><li>AI Agent Fundamentals</li><li>Databricks Fundamentals</li><li>Data Ingestion with Lakeflow Connect</li></ul></div><div class="cert" style="--c:var(--blue)"><div class="ch"><div class="logo"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#0078D4" d="M22.379 23.343a1.62 1.62 0 0 0 1.536-2.14v.002L17.35 1.76A1.62 1.62 0 0 0 15.816.657H8.184A1.62 1.62 0 0 0 6.65 1.76L.086 21.204a1.62 1.62 0 0 0 1.536 2.139h4.741a1.62 1.62 0 0 0 1.535-1.103l.977-2.892 4.947 3.675c.28.208.618.32.966.32m-3.084-12.531 3.624 10.739a.54.54 0 0 1-.51.713v-.001h-.03a.54.54 0 0 1-.322-.106l-9.287-6.9h4.853m6.313 7.006c.116-.326.13-.694.007-1.058L9.79 1.76a1.722 1.722 0 0 0-.007-.02h6.034a.54.54 0 0 1 .512.366l6.562 19.445a.54.54 0 0 1-.338.684"/></svg></div><div><b>Microsoft Azure</b><small>2020</small></div></div><ul><li>Azure Fundamentals</li></ul></div><div class="cert" style="--c:var(--blue)"><div class="ch"><div class="logo"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="1" y="1" width="10.5" height="10.5" fill="#F25022"/><rect x="12.5" y="1" width="10.5" height="10.5" fill="#7FBA00"/><rect x="1" y="12.5" width="10.5" height="10.5" fill="#00A4EF"/><rect x="12.5" y="12.5" width="10.5" height="10.5" fill="#FFB900"/></svg></div><div><b>Microsoft</b><small>2026</small></div></div><ul><li>Microsoft 365 Copilot (MS-4018)</li><li>Defend Against Cyberthreats with Microsoft Security Operations</li></ul></div><div class="cert" style="--c:var(--blue)"><div class="ch"><div class="logo"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M12.19 2.38a9.344 9.344 0 0 0-9.234 6.893c.053-.02-.055.013 0 0-3.875 2.551-3.922 8.11-.247 10.941l.006-.007-.007.03a6.717 6.717 0 0 0 4.077 1.356h5.173l.03.03h5.192c6.687.053 9.376-8.605 3.835-12.35a9.365 9.365 0 0 0-2.821-4.552l-.043.043.006-.05A9.344 9.344 0 0 0 12.19 2.38zm-.358 4.146c1.244-.04 2.518.368 3.486 1.15a5.186 5.186 0 0 1 1.862 4.078v.518c3.53-.07 3.53 5.262 0 5.193h-5.193l-.008.009v-.04H6.785a2.59 2.59 0 0 1-1.067-.23h.001a2.597 2.597 0 1 1 3.437-3.437l3.013-3.012A6.747 6.747 0 0 0 8.11 8.24c.018-.01.04-.026.054-.023a5.186 5.186 0 0 1 3.67-1.69z"/></svg></div><div><b>Google Cloud</b><small>Simplilearn · 2025</small></div></div><ul><li>Google Cloud Platform</li></ul></div><div class="cert" style="--c:var(--cyan)"><div class="ch"><div class="logo"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#1BA0D7" d="M16.331 18.171V17.06l-.022.01c-.25.121-.522.19-.801.203a1.186 1.186 0 01-.806-.237 1.038 1.038 0 01-.352-.498 1.21 1.21 0 01-.023-.667c.052-.225.178-.426.357-.569.16-.134.355-.218.562-.242a1.85 1.85 0 011.061.198l.024.013v-1.117l-.051-.014a2.862 2.862 0 00-1.011-.132 2.34 2.34 0 00-.903.206c-.287.132-.54.327-.739.571a2.221 2.221 0 00-.04 2.705c.295.378.709.645 1.175.756.491.12 1.006.102 1.487-.052l.082-.023M5.336 18.171V17.06l-.022.01c-.25.121-.522.19-.801.203a1.183 1.183 0 01-.806-.237 1.03 1.03 0 01-.351-.498 1.202 1.202 0 01-.024-.667c.052-.225.177-.426.357-.569.16-.134.355-.218.562-.242a1.85 1.85 0 011.061.198l.024.013v-1.117l-.051-.014a2.862 2.862 0 00-1.011-.132 2.344 2.344 0 00-.903.206 2.08 2.08 0 00-.74.571 2.224 2.224 0 00-.041 2.705 2.11 2.11 0 001.176.756c.491.12 1.005.102 1.487-.052l.083-.023M9.26 17.249l-.004.957.07.012c.22.041.441.069.664.085.195.019.391.022.587.012.187-.014.372-.049.551-.104.21-.06.405-.163.571-.305a1.16 1.16 0 00.333-.478 1.31 1.31 0 00-.007-.96 1.068 1.068 0 00-.298-.414 1.261 1.261 0 00-.438-.255l-.722-.268a.388.388 0 01-.197-.188.245.245 0 01.008-.219.382.382 0 01.154-.142.798.798 0 01.257-.074c.153-.022.308-.021.46.005.18.02.358.051.533.096l.038.008v-.883l-.069-.015a4.749 4.749 0 00-.543-.097 2.844 2.844 0 00-.714-.003c-.3.027-.585.143-.821.33-.16.126-.281.293-.351.484-.104.29-.105.608 0 .899.054.145.14.274.252.381.097.093.207.173.327.236.157.084.324.149.497.195.057.017.114.035.17.054l.085.031.024.01c.084.03.162.078.226.14.045.042.08.094.101.151a.325.325 0 01.001.161.339.339 0 01-.166.198.856.856 0 01-.275.086 2.032 2.032 0 01-.427.021 5.208 5.208 0 01-.557-.074 9.195 9.195 0 01-.287-.067l-.033-.006zm-2.475.995h1.05v-4.167h-1.05v4.167zm12.162-2.936a1.095 1.095 0 011.541.158 1.094 1.094 0 01-.157 1.541l-.017.014a1.096 1.096 0 01-1.367-1.713m-1.525.854a2.193 2.193 0 002.666 2.107 2.139 2.139 0 00.701-3.937 2.207 2.207 0 00-3.367 1.83M22.961 10.728a.52.52 0 001.039 0V9.573a.52.52 0 00-1.039 0v1.155M20.117 10.728a.522.522 0 001.041 0V8.139a.521.521 0 00-1.04 0v2.589M17.231 11.771a.521.521 0 001.039 0V6.17a.52.52 0 00-1.039 0v5.601M14.393 10.728a.521.521 0 001.04 0V8.139a.52.52 0 00-1.039 0v2.589M11.494 10.728a.522.522 0 001.039 0V9.573a.52.52 0 00-1.039 0v1.155M8.624 10.728a.52.52 0 001.039 0V8.139a.52.52 0 00-1.039 0v2.589M5.737 11.771a.52.52 0 001.039 0V6.17a.52.52 0 00-1.039 0v5.601M2.876 10.728a.522.522 0 001.04 0V8.139a.52.52 0 00-1.039 0v2.589M0 10.728a.521.521 0 001.039 0V9.573a.52.52 0 00-1.039 0v1.155"/></svg></div><div><b>Cisco</b><small>2026</small></div></div><ul><li>Cyber Threat Management</li><li>Introduction to Cybersecurity</li><li>Introduction to Modern AI</li></ul></div><div class="cert" style="--c:var(--rose)"><div class="ch"><div class="logo"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#EE3124" d="M0 9.785h6.788v4.454H0zm8.666-6.33h6.668v4.453H8.666zm0 12.637h6.668v4.454H8.666zm8.522-6.307H24v4.454h-6.812zM2.792 3.455C1.372 3.814.265 5.404 0 7.425v.506h6.788V3.454zM0 16.091v.554c.24 1.926 1.276 3.466 2.624 3.9h4.188v-4.454zm24-8.184v-.506c-.265-1.998-1.372-3.587-2.792-3.972h-4.02v4.454H24zM21.376 20.57c1.324-.458 2.36-1.974 2.624-3.9v-.554h-6.812v4.454Z"/></svg></div><div><b>Fortinet</b><small>Network Security Expert</small></div></div><ul><li>NSE 1, 2 &amp; 3 Certified Associate</li></ul></div><div class="cert" style="--c:var(--violet)"><div class="ch"><div class="logo"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#0056D2" d="M11.374 23.977c-4.183-.21-8.006-2.626-9.959-6.347-2.097-3.858-1.871-8.864.732-12.454C4.748 1.338 9.497-.698 14.281.23c4.583.857 8.351 4.494 9.358 8.911 1.122 4.344-.423 9.173-3.925 12.04-2.289 1.953-5.295 2.956-8.34 2.797zm7.705-8.05a588.737 588.737 0 0 0-3.171-1.887c-.903 1.483-2.885 2.248-4.57 1.665-2.024-.639-3.394-2.987-2.488-5.134.801-2.009 2.79-2.707 4.357-2.464a4.19 4.19 0 0 1 2.623 1.669c1.077-.631 2.128-1.218 3.173-1.855-2.03-3.118-6.151-4.294-9.656-2.754-3.13 1.423-4.89 4.68-4.388 7.919.54 3.598 3.73 6.486 7.716 6.404a7.664 7.664 0 0 0 6.404-3.563z"/></svg></div><div><b>Stanford · Coursera</b><small>2020</small></div></div><ul><li>Machine Learning</li></ul></div><div class="cert" style="--c:var(--amber)"><div class="ch"><div class="logo"><span class="mono-logo" style="--lc:#f5b547">RPG</span></div><div><b>BrainBench</b><small>IBM i</small></div></div><ul><li>RPG certified</li><li>OS/400 certified</li></ul></div><div class="cert" style="--c:var(--green)"><div class="ch"><div class="logo"><span class="mono-logo" style="--lc:#34d399">ITIL</span></div><div><b>AXELOS</b><small>IT service management</small></div></div><ul><li>ITIL v3 Foundation</li></ul></div></div>
         <div class="edu">
           <h3>Education</h3>
           <div><b>M.B.A., Finance</b><span>University of Madras · 2009</span></div>
@@ -810,20 +846,42 @@ document.getElementById('jobs').innerHTML = JOBS.map(j => `
 
 /* ---------- Products ---------- */
 const PRODS = [
- { n:'Transmute', c:'var(--violet)', st:'private beta', d:'AI-powered data transformation from any format to any format. Describe the target layout once, review the mapping in plain English, reuse it forever.', l:[['Request a demo','https://github.com/ashokexplore/ashokexplore.github.io/issues/new?template=collaborate.yml&title=%5BTransmute%5D+Collaboration+request']] },
- { n:'ShipLens', c:'var(--blue)', repo:'Shiplens', st:'open source', d:'Turns any Git repository’s history into a delivery dashboard: deployments, business themes, effort and hotspots. Rule-based and read-only.', l:[['Source','https://github.com/ashokexplore/Shiplens']] },
- { n:'Tombstone', c:'var(--green)', repo:'tombstone', st:'open source', d:'Finds database objects nothing uses any more, proves it, and cleans them up safely through dev, UAT and prod with approval gates.', l:[['Source','https://github.com/ashokexplore/tombstone']] },
- { n:'NeatDesk', c:'var(--cyan)', repo:'NeatDesk', st:'macOS · Windows', d:'A smart file organizer that groups by subject, previews every move and can undo everything. Fully offline.', l:[['Download','https://github.com/ashokexplore/NeatDesk/releases/latest'],['Source','https://github.com/ashokexplore/NeatDesk']] },
- { n:'ClipVault', c:'var(--amber)', repo:'ClipVault', st:'macOS · Windows', d:'Local, private clipboard history with instant search, auto-categorized clips and pinned favorites.', l:[['Download','https://github.com/ashokexplore/ClipVault/releases/latest'],['Source','https://github.com/ashokexplore/ClipVault']] },
- { n:'Video-to-World', c:'var(--rose)', repo:'video-to-world', st:'AI experiment', d:'Turns a phone video into a toy-brick world with free, local AI, keeping the original audio and stripping location metadata.', l:[['Source','https://github.com/ashokexplore/video-to-world']] },
- { n:'Alpaca Trading Bot', c:'var(--green)', repo:'alpaca-multi-strategy-bot', st:'paper trading', d:'Rule-based strategies in separate sub-accounts, each with its own risk controls and a validator that tests skill versus luck.', l:[['Source','https://github.com/ashokexplore/alpaca-multi-strategy-bot']] }
+ { n:'Transmute', c:'var(--violet)', st:'private beta', d:'AI-powered data transformation from any format to any format. Describe the target layout once, review the mapping in plain English, reuse it forever.', l:[['Request a demo','https://github.com/ashokexplore/ashokexplore.github.io/issues/new?template=collaborate.yml&title=%5BTransmute%5D+Collaboration+request']],
+   v:`<div class="mk"><div class="fm"><span>CSV</span><span>XLSX</span><span>PDF spec</span><em>→</em><span>NACHA</span></div>
+      <div class="mp"><span>acct_no</span><em>→</em><span>Account · pad(17)</span><span>amount</span><em>→</em><span>Amount · cents</span><span>txn_date</span><em>→</em><span>Date · YYMMDD</span></div>
+      <div class="rw"><b style="background:#a78bfa">AI</b>14 of 14 fields mapped</div></div>` },
+ { n:'ShipLens', c:'var(--blue)', repo:'Shiplens', st:'open source', d:'Turns any Git repository’s history into a delivery dashboard: deployments, business themes, effort and hotspots. Rule-based and read-only.', l:[['Source','https://github.com/ashokexplore/Shiplens']],
+   v:`<div class="mk"><div class="kp"><div><b>142</b>deploys</div><div><b>38%</b>features</div><div><b>12</b>releases</div></div>
+      <div class="br">${[40,62,48,80,66,95,58,74].map(h=>`<i style="height:${h}%"></i>`).join('')}</div>
+      <div class="rw"><b style="background:#60a5fa">FEATURE</b>Checkout supports saved carts</div></div>` },
+ { n:'Tombstone', c:'var(--green)', repo:'tombstone', st:'open source', d:'Finds database objects nothing uses any more, proves it, and cleans them up safely through dev, UAT and prod with approval gates.', l:[['Source','https://github.com/ashokexplore/tombstone']],
+   v:`<div class="mk"><div class="pl"><span>Scan</span><em>→</em><span>Prove</span><em>→</em><span class="g">Approve</span><em>→</em><span>Quarantine</span><em>→</em><span>Purge</span></div>
+      <div class="env"><span>dev ✓</span><span>UAT ✓</span><span class="on">prod …</span></div>
+      <div class="rw"><b style="background:#34d399">CLEANUP</b>idx_orders_legacy · 0 scans</div>
+      <div class="rw"><b style="background:#f5b547">REVIEW</b>customer_notes_old</div></div>` },
+ { n:'NeatDesk', c:'var(--cyan)', repo:'NeatDesk', st:'macOS · Windows', d:'A smart file organizer that groups by subject, previews every move and can undo everything. Fully offline.', l:[['Download','https://github.com/ashokexplore/NeatDesk/releases/latest'],['Source','https://github.com/ashokexplore/NeatDesk']],
+   v:`<img class="shot" src="https://raw.githubusercontent.com/ashokexplore/NeatDesk/main/docs/images/preview-mac.png" alt="NeatDesk on macOS showing where each file will go and why" loading="lazy">` },
+ { n:'ClipVault', c:'var(--amber)', repo:'ClipVault', st:'macOS · Windows', d:'Local, private clipboard history with instant search, auto-categorized clips and pinned favorites.', l:[['Download','https://github.com/ashokexplore/ClipVault/releases/latest'],['Source','https://github.com/ashokexplore/ClipVault']],
+   v:`<div class="mk"><div class="sr2">⌘⇧V &nbsp;Search clipboard…</div>
+      <div class="rw"><b style="background:#3b82f6">URL</b>github.com/ashokexplore</div>
+      <div class="rw"><b style="background:#8b5cf6">SQL</b>SELECT id, name FROM users…</div>
+      <div class="rw"><b style="background:#10b981">JSON</b>{ "theme": "dark" }</div></div>` },
+ { n:'Video-to-World', c:'var(--rose)', repo:'video-to-world', st:'AI experiment', d:'Turns a phone video into a toy-brick world with free, local AI, keeping the original audio and stripping location metadata.', l:[['Source','https://github.com/ashokexplore/video-to-world']],
+   v:`<div class="ba"><figure><img src="https://raw.githubusercontent.com/ashokexplore/video-to-world/main/samples/house-a-input.jpg" alt="Input video frame of a house" loading="lazy"><figcaption>input</figcaption></figure><figure><img src="https://raw.githubusercontent.com/ashokexplore/video-to-world/main/samples/house-a-toyworld.jpg" alt="The same frame as a toy-brick world" loading="lazy"><figcaption>toy-brick world</figcaption></figure></div>` },
+ { n:'Alpaca Trading Bot', c:'var(--green)', repo:'alpaca-multi-strategy-bot', st:'paper trading', d:'Rule-based strategies in separate sub-accounts, each with its own risk controls and a validator that tests skill versus luck.', l:[['Source','https://github.com/ashokexplore/alpaca-multi-strategy-bot']],
+   v:`<div class="mk"><div class="kp"><div><b>4</b>sub-accounts</div><div><b>8</b>strategies</div><div><b>57</b>tests</div></div>
+      <svg class="spark" viewBox="0 0 200 50" preserveAspectRatio="none" aria-hidden="true"><path d="M0 42 L20 38 L40 40 L60 30 L80 33 L100 24 L120 26 L140 16 L160 19 L180 9 L200 6" fill="none" stroke="#34d399" stroke-width="2"/><path d="M0 42 L20 38 L40 40 L60 30 L80 33 L100 24 L120 26 L140 16 L160 19 L180 9 L200 6 V50 H0Z" fill="rgba(52,211,153,.12)"/></svg>
+      <div class="rw"><b style="background:#f5b547">RISK</b>drawdown throttle · kill switch</div></div>` }
 ];
 document.getElementById('prods').innerHTML = PRODS.map(p => `
   <article class="prod rv" style="--c:${p.c}" ${p.repo ? `data-repo="${p.repo}"` : ''}>
-    <div class="ph"><h3>${p.n}</h3><span class="st">${p.st}</span></div>
-    <p>${p.d}</p>
-    <div class="meta" data-meta></div>
-    <div class="lk">${p.l.map(([t,u],k) => `<a class="btn sm" href="${u}" target="_blank" rel="noopener">${k===0 && p.repo ? '<svg aria-hidden="true"><use href="#i-gh"/></svg>' : ''}${t}</a>`).join('')}</div>
+    <div class="viz" aria-hidden="${p.v.includes('<img') ? 'false' : 'true'}">${p.v}</div>
+    <div class="pb">
+      <div class="ph"><h3>${p.n}</h3><span class="st">${p.st}</span></div>
+      <p>${p.d}</p>
+      <div class="meta" data-meta></div>
+      <div class="lk">${p.l.map(([t,u],k) => `<a class="btn sm" href="${u}" target="_blank" rel="noopener">${k===0 && p.repo ? '<svg aria-hidden="true"><use href="#i-gh"/></svg>' : ''}${t}</a>`).join('')}</div>
+    </div>
   </article>`).join('');
 fetch('https://api.github.com/users/ashokexplore/repos?per_page=100&sort=pushed').then(r => r.ok ? r.json() : Promise.reject()).then(rs => {
   const ago = d => { const m = Math.floor((Date.now() - new Date(d)) / 2592e6); return m < 1 ? 'this month' : m < 12 ? `${m} mo ago` : `${Math.floor(m/12)} yr ago`; };
