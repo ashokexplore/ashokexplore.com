@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ashok Kumar Venkatesan · Solution Architect</title>
+<meta name="description" content="Ashok Kumar Venkatesan is a Solution Architect who designs and ships private-by-design software: AI data transformation, local-first desktop apps and developer tools.">
+<link rel="canonical" href="https://ashokexplore.com/">
+<meta property="og:title" content="Ashok Kumar Venkatesan · Solution Architect">
+<meta property="og:description" content="I design and ship software that's private by design: AI data transformation, local-first desktop apps and developer tools.">
+<meta property="og:type" content="profile">
+<meta property="og:url" content="https://ashokexplore.com/">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#0b0d12">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Ashok Kumar Venkatesan","jobTitle":"Solution Architect","url":"https://ashokexplore.com/","sameAs":["https://www.linkedin.com/in/ashokkumar1983/","https://github.com/ashokexplore"]}
+</script>
+<style>
+  :root {
+    --bg: #0b0d12; --bg-2: #11141b; --card: #141823; --border: #232838;
+    --text: #e8eaf0; --muted: #9aa3b5; --accent: #6d84ff; --accent-2: #38d6b0;
+    --radius: 16px; --max: 1120px;
+  }
+  @media (prefers-color-scheme: light) {
+    :root { --bg: #f7f8fb; --bg-2: #ffffff; --card: #ffffff; --border: #e3e6ee; --text: #121521; --muted: #5b6477; --accent: #3b55e6; --accent-2: #0f9e7d; }
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; scroll-padding-top: 72px; }
+  body { margin: 0; font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; -webkit-font-smoothing: antialiased; }
+  a { color: inherit; text-decoration: none; }
+  .wrap { max-width: var(--max); margin: 0 auto; padding: 0 24px; }
+  .mono { font-family: "JetBrains Mono", monospace; }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 6px; }
+
+  /* Nav */
+  header.nav { position: sticky; top: 0; z-index: 10; backdrop-filter: saturate(160%) blur(14px); -webkit-backdrop-filter: saturate(160%) blur(14px); background: color-mix(in srgb, var(--bg) 78%, transparent); border-bottom: 1px solid var(--border); }
+  .nav .wrap { display: flex; align-items: center; justify-content: space-between; height: 64px; }
+  .brand { display: flex; align-items: center; gap: 10px; font-weight: 700; letter-spacing: -0.01em; }
+  .logo { width: 32px; height: 32px; border-radius: 9px; background: linear-gradient(135deg, var(--accent), var(--accent-2)); display: grid; place-items: center; color: #fff; font-size: 13px; font-weight: 800; }
+  .nav nav { display: flex; gap: 26px; font-size: 14px; color: var(--muted); }
+  .nav nav a:hover { color: var(--text); }
+  @media (max-width: 760px) { .nav nav a:not(.ext) { display: none; } .nav nav { gap: 16px; } }
+  @media (max-width: 420px) { .brand .full { display: none; } }
+
+  /* Hero */
+  .hero { padding: 84px 0 80px; position: relative; overflow: hidden; }
+  .hero::before { content: ""; position: absolute; inset: -30% -12% auto auto; width: 760px; height: 760px; border-radius: 50%; pointer-events: none; background: radial-gradient(closest-side, color-mix(in srgb, var(--accent) 22%, transparent), transparent); }
+  .hero::after { content: ""; position: absolute; inset: auto auto -45% -15%; width: 620px; height: 620px; border-radius: 50%; pointer-events: none; background: radial-gradient(closest-side, color-mix(in srgb, var(--accent-2) 13%, transparent), transparent); }
+  .hero-grid { position: relative; z-index: 1; display: grid; grid-template-columns: 1.2fr 0.8fr; gap: 56px; align-items: center; }
+  @media (max-width: 940px) { .hero-grid { grid-template-columns: 1fr; gap: 44px; } }
+  .eyebrow { display: inline-flex; align-items: center; gap: 10px; font-size: 13px; color: var(--muted); border: 1px solid var(--border); border-radius: 999px; padding: 6px 14px 6px 8px; background: var(--bg-2); }
+  .open { display: inline-flex; align-items: center; gap: 6px; font-weight: 600; color: var(--accent-2); background: color-mix(in srgb, var(--accent-2) 12%, transparent); padding: 3px 10px; border-radius: 999px; }
+  .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--accent-2); animation: pulse 2.2s infinite; }
+  @keyframes pulse { 0% { box-shadow: 0 0 0 0 color-mix(in srgb, var(--accent-2) 55%, transparent); } 70%, 100% { box-shadow: 0 0 0 9px transparent; } }
+  .hello { font-size: 14px; color: var(--accent); margin: 26px 0 0; }
+  h1 { font-size: clamp(36px, 5vw, 60px); line-height: 1.04; letter-spacing: -0.035em; margin: 10px 0 18px; font-weight: 800; }
+  .grad { background: linear-gradient(90deg, var(--accent), var(--accent-2)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+  .role { font-size: clamp(20px, 2.4vw, 26px); font-weight: 600; letter-spacing: -0.02em; margin: 0 0 18px; }
+  .rotator { display: inline-block; white-space: nowrap; }
+  .rotator.swap { animation: swap .5s ease; }
+  @keyframes swap { 0% { opacity: 0; transform: translateY(12px); filter: blur(4px); } 100% { opacity: 1; transform: none; filter: none; } }
+  .lead { font-size: 18px; color: var(--muted); max-width: 600px; margin: 0 0 30px; }
+  .lead b { color: var(--text); font-weight: 600; }
+  .cta { display: flex; gap: 12px; flex-wrap: wrap; }
+  .btn { display: inline-flex; align-items: center; gap: 8px; padding: 12px 20px; border-radius: 10px; font-weight: 600; font-size: 15px; border: 1px solid var(--border); background: var(--bg-2); transition: transform .15s, border-color .15s, box-shadow .15s; }
+  .btn:hover { transform: translateY(-1px); border-color: var(--accent); }
+  .btn.primary { background: linear-gradient(135deg, var(--accent), color-mix(in srgb, var(--accent) 70%, var(--accent-2))); border-color: transparent; color: #fff; box-shadow: 0 10px 28px -12px var(--accent); }
+  .btn svg { width: 18px; height: 18px; flex-shrink: 0; }
+  .btn.sm { padding: 8px 14px; font-size: 13.5px; }
+
+  /* Profile card */
+  .profile { position: relative; padding: 28px; border-radius: 22px; border: 1px solid var(--border); background: color-mix(in srgb, var(--card) 92%, transparent); box-shadow: 0 30px 70px -40px rgba(0,0,0,.6); }
+  .profile .top { display: flex; align-items: center; gap: 16px; margin-bottom: 22px; }
+  .avatar { width: 72px; height: 72px; border-radius: 20px; flex-shrink: 0; display: grid; place-items: center; font-size: 26px; font-weight: 800; color: #fff; background: linear-gradient(135deg, var(--accent), var(--accent-2)); box-shadow: 0 16px 36px -16px var(--accent); }
+  .profile h2 { font-size: 19px; margin: 0; letter-spacing: -0.01em; }
+  .profile .sub { color: var(--muted); font-size: 14px; }
+  .facts { list-style: none; margin: 0 0 22px; padding: 0; display: grid; gap: 12px; font-size: 14.5px; }
+  .facts li { display: grid; grid-template-columns: 22px 1fr; gap: 10px; align-items: start; }
+  .facts svg { width: 18px; height: 18px; color: var(--accent); margin-top: 2px; }
+  .facts span { color: var(--muted); }
+  .facts b { color: var(--text); font-weight: 600; }
+  .stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+  .stat { padding: 12px; border-radius: 12px; border: 1px solid var(--border); background: var(--bg-2); text-align: center; }
+  .stat b { display: block; font-size: 22px; line-height: 1.1; letter-spacing: -0.02em; }
+  .stat span { color: var(--muted); font-size: 11.5px; line-height: 1.3; display: block; margin-top: 4px; }
+
+  /* Sections */
+  section { padding: 84px 0; }
+  section.alt { background: var(--bg-2); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+  .sec-head { margin-bottom: 40px; }
+  .kicker { font-size: 13px; color: var(--accent); }
+  h2.title { font-size: clamp(28px, 4vw, 38px); letter-spacing: -0.025em; margin: 8px 0 10px; line-height: 1.15; }
+  .sec-head p { color: var(--muted); margin: 0; max-width: 660px; }
+
+  /* About */
+  .about { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: start; }
+  @media (max-width: 860px) { .about { grid-template-columns: 1fr; gap: 32px; } }
+  .about .story p { margin: 0 0 16px; font-size: 16.5px; color: var(--muted); }
+  .about .story p b { color: var(--text); font-weight: 600; }
+  .focus { display: grid; gap: 14px; }
+  .fcard { display: grid; grid-template-columns: 44px 1fr; gap: 14px; padding: 18px; border-radius: 14px; border: 1px solid var(--border); background: var(--card); }
+  .fcard .ic { width: 44px; height: 44px; border-radius: 11px; display: grid; place-items: center; background: color-mix(in srgb, var(--c, var(--accent)) 16%, transparent); color: var(--c, var(--accent)); }
+  .fcard .ic svg { width: 22px; height: 22px; }
+  .fcard h3 { margin: 0 0 2px; font-size: 16px; }
+  .fcard p { margin: 0; color: var(--muted); font-size: 14px; }
+
+  /* Work */
+  .work { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 20px; }
+  .proj { display: flex; flex-direction: column; padding: 24px; border-radius: var(--radius); border: 1px solid var(--border); background: var(--card); transition: border-color .2s, transform .2s, box-shadow .2s; }
+  .proj:hover { border-color: color-mix(in srgb, var(--c) 60%, var(--border)); transform: translateY(-2px); box-shadow: 0 18px 40px -24px rgba(0,0,0,.5); }
+  .proj.feature { grid-column: 1 / -1; display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 32px; align-items: center; }
+  @media (max-width: 860px) { .proj.feature { grid-template-columns: 1fr; } }
+  .ptitle { display: flex; align-items: center; gap: 12px; margin-bottom: 10px; flex-wrap: wrap; }
+  .picon { width: 40px; height: 40px; border-radius: 11px; display: grid; place-items: center; background: color-mix(in srgb, var(--c) 18%, transparent); color: var(--c); flex-shrink: 0; }
+  .picon svg { width: 21px; height: 21px; }
+  .proj h3 { margin: 0; font-size: 20px; letter-spacing: -0.015em; }
+  .status { font-size: 11.5px; font-weight: 600; padding: 3px 10px; border-radius: 999px; white-space: nowrap; color: var(--c); border: 1px solid color-mix(in srgb, var(--c) 45%, transparent); background: color-mix(in srgb, var(--c) 10%, transparent); }
+  .proj .tagline { color: var(--muted); margin: 0 0 16px; font-size: 15px; }
+  .chips { display: flex; flex-wrap: wrap; gap: 7px; margin-bottom: 18px; }
+  .chip { font-family: "JetBrains Mono", monospace; font-size: 11.5px; padding: 3px 10px; border-radius: 999px; border: 1px solid var(--border); color: var(--muted); background: var(--bg-2); }
+  .meta { display: flex; gap: 16px; font-size: 12.5px; color: var(--muted); margin-bottom: 16px; flex-wrap: wrap; min-height: 0; }
+  .meta:empty { display: none; }
+  .meta span { display: inline-flex; align-items: center; gap: 6px; }
+  .lang-dot { width: 9px; height: 9px; border-radius: 50%; display: inline-block; }
+  .links { display: flex; gap: 8px; flex-wrap: wrap; margin-top: auto; }
+  .features { list-style: none; padding: 0; margin: 0 0 18px; display: grid; gap: 7px; font-size: 14.5px; }
+  .features li { display: flex; gap: 10px; }
+  .features li::before { content: ""; flex-shrink: 0; margin-top: 8px; width: 6px; height: 6px; border-radius: 50%; background: var(--c); }
+  .mock { border-radius: 12px; border: 1px solid var(--border); background: var(--bg-2); overflow: hidden; font-size: 12px; box-shadow: 0 24px 50px -28px rgba(0,0,0,.55); }
+  .mock .bar { display: flex; gap: 6px; padding: 10px 12px; border-bottom: 1px solid var(--border); }
+  .mock .bar i { width: 10px; height: 10px; border-radius: 50%; background: var(--border); }
+  .mock .content { padding: 14px; display: grid; gap: 10px; }
+  .fmt { display: flex; gap: 6px; flex-wrap: wrap; }
+  .fmt span { font-size: 10px; font-weight: 700; padding: 2px 8px; border-radius: 6px; background: color-mix(in srgb, #c084fc 16%, transparent); color: #c084fc; }
+  .map { display: grid; grid-template-columns: 1fr auto 1fr; gap: 6px 8px; align-items: center; font-family: "JetBrains Mono", monospace; font-size: 10.5px; }
+  .map .h { color: var(--muted); font-size: 10px; text-transform: uppercase; letter-spacing: .06em; font-family: Inter, sans-serif; font-weight: 600; }
+  .map .f { padding: 6px 8px; border-radius: 6px; background: var(--card); border: 1px solid var(--border); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .map .arrow { color: #c084fc; font-weight: 700; }
+  .row { display: flex; align-items: center; gap: 10px; padding: 8px 10px; border-radius: 8px; background: var(--card); border: 1px solid var(--border); }
+  .row .t { flex: 1; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; font-family: "JetBrains Mono", monospace; font-size: 11px; }
+  .badge { font-size: 10px; font-weight: 700; padding: 2px 8px; border-radius: 999px; color: #fff; }
+  #more-wrap { margin-top: 32px; display: none; }
+  #more-wrap h3 { font-size: 18px; margin: 0 0 16px; }
+
+  /* Approach & stack */
+  .principles { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px; }
+  .principle { padding: 26px; border-radius: var(--radius); border: 1px solid var(--border); background: var(--card); }
+  .principle .ic { width: 40px; height: 40px; border-radius: 10px; display: grid; place-items: center; background: color-mix(in srgb, var(--accent) 14%, transparent); color: var(--accent); margin-bottom: 14px; }
+  .principle .ic svg { width: 20px; height: 20px; }
+  .principle h3 { margin: 0 0 6px; font-size: 17px; }
+  .principle p { margin: 0; color: var(--muted); font-size: 14.5px; }
+  .skills { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 24px; }
+  .skill h3 { margin: 0 0 12px; font-size: 13px; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); font-weight: 600; }
+
+  /* Contact */
+  .contact { text-align: center; padding: 100px 0; }
+  .contact p { color: var(--muted); max-width: 580px; margin: 0 auto 28px; }
+  .contact .cta { justify-content: center; }
+  footer { border-top: 1px solid var(--border); padding: 28px 0; color: var(--muted); font-size: 14px; }
+  footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+  footer a:hover { color: var(--text); }
+
+  .reveal { opacity: 0; transform: translateY(14px); transition: opacity .6s ease, transform .6s ease; }
+  .reveal.in { opacity: 1; transform: none; }
+  @media (prefers-reduced-motion: reduce) { .reveal { opacity: 1; transform: none; transition: none; } .dot, .rotator.swap { animation: none; } html { scroll-behavior: auto; } }
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-li" viewBox="0 0 24 24"><path fill="currentColor" d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 110-4.13 2.06 2.06 0 010 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></symbol>
+  <symbol id="i-gh" viewBox="0 0 16 16"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></symbol>
+</svg>
+
+<header class="nav">
+  <div class="wrap">
+    <a href="#top" class="brand"><span class="logo">AK</span><span class="full">Ashok Kumar Venkatesan</span></a>
+    <nav aria-label="Main">
+      <a href="#about">About</a>
+      <a href="#work">Work</a>
+      <a href="#approach">Approach</a>
+      <a href="#stack">Stack</a>
+      <a href="#contact">Contact</a>
+      <a class="ext" href="https://www.linkedin.com/in/ashokkumar1983/" target="_blank" rel="noopener">LinkedIn ↗</a>
+      <a class="ext" href="https://github.com/ashokexplore" target="_blank" rel="noopener">GitHub ↗</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow"><span class="open"><span class="dot"></span>Open to collaboration</span>Solution Architect</span>
+        <p class="hello mono">// hi, I'm Ashok</p>
+        <h1>Ashok Kumar <span class="grad">Venkatesan</span></h1>
+        <p class="role">I build software that's <span class="grad rotator" id="rotator">private by design</span>.</p>
+        <p class="lead">I'm a <b>Solution Architect</b> who designs and ships focused products end to end, from an <b>AI engine that converts data between any formats</b> to privacy-first apps for <b>macOS, Windows and engineering teams</b>. Each one does one job well, explains its results, and keeps your data where it belongs.</p>
+        <div class="cta">
+          <a class="btn primary" href="#work">See my work →</a>
+          <a class="btn" href="https://www.linkedin.com/in/ashokkumar1983/" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-li"/></svg>Let's talk</a>
+          <a class="btn" href="https://github.com/ashokexplore" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-gh"/></svg>GitHub</a>
+        </div>
+      </div>
+
+      <aside class="profile" aria-label="Profile summary">
+        <div class="top">
+          <div class="avatar" aria-hidden="true">AK</div>
+          <div>
+            <h2>Ashok Kumar Venkatesan</h2>
+            <div class="sub">Solution Architect · Builder</div>
+          </div>
+        </div>
+        <ul class="facts">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4-6 4 1.5-7.5L2 9h7z"/></svg><span><b>Focus:</b> AI data transformation, local-first apps, developer tooling</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg><span><b>Ships for:</b> web, macOS, Windows and CI pipelines</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 18l6-6-6-6M8 6l-6 6 6 6"/></svg><span><b>Works in:</b> Java, TypeScript, C#/.NET, Python</span></li>
+        </ul>
+        <div class="stats">
+          <div class="stat"><b>4</b><span>Products built end to end</span></div>
+          <div class="stat"><b id="stat-repos">6</b><span>Open source on GitHub</span></div>
+          <div class="stat"><b>1</b><span>AI product in private beta</span></div>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <section id="about" class="alt">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div class="kicker mono">// about</div>
+        <h2 class="title">Architect by role, builder by habit</h2>
+      </div>
+      <div class="about">
+        <div class="story reveal">
+          <p>I'm a Solution Architect who still likes to build. Most of my work starts with a familiar, messy problem (a data format nobody wants to map by hand, a cluttered downloads folder, a release nobody can explain) and ends with a <b>small, focused product</b> that solves it properly.</p>
+          <p>I care about software people can trust. That means keeping data <b>on your machine</b> wherever possible, showing a <b>preview before anything changes</b>, and making every result <b>explainable</b> instead of a black box.</p>
+          <p>Right now I'm building <b>Transmute</b>, an AI-powered engine that turns any data format into any other, and releasing open-source tools for desktops and engineering teams along the way.</p>
+        </div>
+        <div class="focus reveal">
+          <div class="fcard" style="--c:#6d84ff">
+            <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="8.5" y="14" width="7" height="7" rx="1.5"/><path d="M6.5 10v2h11v-2M12 12v2"/></svg></div>
+            <div><h3>Solution architecture</h3><p>Turning business problems into clear, maintainable system designs, then building them.</p></div>
+          </div>
+          <div class="fcard" style="--c:#c084fc">
+            <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h11l-3-3M20 17H9l3 3"/></svg></div>
+            <div><h3>AI-powered data products</h3><p>Using AI where it actually helps, like field mapping, with people reviewing every step.</p></div>
+          </div>
+          <div class="fcard" style="--c:#38d6b0">
+            <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0110 0v4"/></svg></div>
+            <div><h3>Local-first desktop apps</h3><p>Fast, offline, cross-platform tools that never send your data anywhere.</p></div>
+          </div>
+          <div class="fcard" style="--c:#f0a35b">
+            <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 5-6"/></svg></div>
+            <div><h3>Developer &amp; delivery tooling</h3><p>Dashboards and workflows that make engineering work visible and safe to change.</p></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="work">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div class="kicker mono">// work</div>
+        <h2 class="title">Things I've built</h2>
+        <p>Each project solves one problem well. Most are open source. Transmute is in private development, Video-to-World is an AI experiment, and the trading bot runs in paper mode.</p>
+      </div>
+
+      <div class="work">
+        <article class="proj feature reveal" style="--c:#c084fc">
+          <div>
+            <div class="ptitle">
+              <div class="picon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h11l-3-3M20 17H9l3 3"/><circle cx="18" cy="7" r="2"/><circle cx="6" cy="17" r="2"/></svg></div>
+              <h3>Transmute</h3>
+              <span class="status">Private · In development</span>
+            </div>
+            <p class="tagline">AI-powered data transformation from any format to any format. Describe the target layout once, then reuse it forever.</p>
+            <ul class="features">
+              <li>Upload a sample file and a target layout spec (PDF, Word, spreadsheet or screenshot) and AI maps every field</li>
+              <li>Review each mapping in plain English and preview the exact output before anything runs</li>
+              <li>Handles CSV, Excel, delimited and fixed-width formats such as NACHA/ACH files and bank statements</li>
+              <li>Save mappings as reusable profiles and schedule runs from SFTP or cloud file shares</li>
+            </ul>
+            <div class="chips"><span class="chip">Angular 20</span><span class="chip">Node.js</span><span class="chip">Express</span><span class="chip">Azure OpenAI</span><span class="chip">Kubernetes</span></div>
+            <div class="links">
+              <a class="btn primary sm" href="https://github.com/ashokexplore/ashokexplore.github.io/issues/new?template=collaborate.yml&amp;title=%5BTransmute%5D+Collaboration+request" target="_blank" rel="noopener">Request a demo</a>
+              <a class="btn sm" href="https://www.linkedin.com/in/ashokkumar1983/" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-li"/></svg>Message me</a>
+            </div>
+          </div>
+          <div class="mock" aria-hidden="true">
+            <div class="bar"><i></i><i></i><i></i></div>
+            <div class="content">
+              <div class="fmt"><span>CSV</span><span>XLSX</span><span>PDF spec</span><span>→</span><span>NACHA</span><span>DAT</span></div>
+              <div class="map">
+                <span class="h">Input field</span><span></span><span class="h">Output field</span>
+                <span class="f">acct_no</span><span class="arrow">→</span><span class="f">Account Number · pad(17)</span>
+                <span class="f">amount</span><span class="arrow">→</span><span class="f">Amount · cents, zero-fill</span>
+                <span class="f">txn_date</span><span class="arrow">→</span><span class="f">Effective Date · YYMMDD</span>
+                <span class="f">payee</span><span class="arrow">→</span><span class="f">Receiver Name · upper(22)</span>
+              </div>
+              <div class="row"><span class="badge" style="background:#c084fc">AI</span><span class="t">14 of 14 fields mapped · ready to preview</span></div>
+            </div>
+          </div>
+        </article>
+
+        <article class="proj reveal" style="--c:#6d84ff" data-repo="Shiplens">
+          <div class="ptitle"><div class="picon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 5-6"/></svg></div><h3>ShipLens</h3></div>
+          <p class="tagline">See what your team shipped. Turns any Git repository's history into a delivery dashboard of deployments, themes, effort and hotspots. Rule-based and read-only.</p>
+          <div class="chips"><span class="chip">Java 21</span><span class="chip">Spring Boot</span><span class="chip">JGit</span><span class="chip">PostgreSQL</span><span class="chip">Angular 20</span></div>
+          <div class="meta" data-meta></div>
+          <div class="links"><a class="btn primary sm" href="https://github.com/ashokexplore/Shiplens" target="_blank" rel="noopener">View source</a><a class="btn sm" href="https://github.com/ashokexplore/Shiplens#quick-start-demo-mode-no-database-needed" target="_blank" rel="noopener">Quick start</a></div>
+        </article>
+
+        <article class="proj reveal" style="--c:#38d6b0" data-repo="NeatDesk">
+          <div class="ptitle"><div class="picon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7a2 2 0 012-2h4l2 2h8a2 2 0 012 2v8a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><path d="M9 13l2 2 4-4"/></svg></div><h3>NeatDesk</h3></div>
+          <p class="tagline">A tidy folder in three clicks. A smart file organizer for macOS and Windows that groups by subject, previews every move and can undo everything. Fully offline.</p>
+          <div class="chips"><span class="chip">C#</span><span class="chip">.NET 8</span><span class="chip">macOS</span><span class="chip">Windows</span></div>
+          <div class="meta" data-meta></div>
+          <div class="links"><a class="btn primary sm" href="https://github.com/ashokexplore/NeatDesk/releases/latest" target="_blank" rel="noopener">Download</a><a class="btn sm" href="https://github.com/ashokexplore/NeatDesk" target="_blank" rel="noopener">View source</a></div>
+        </article>
+
+        <article class="proj reveal" style="--c:#f0a35b" data-repo="ClipVault">
+          <div class="ptitle"><div class="picon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="2" width="8" height="4" rx="1"/><path d="M16 4h2a2 2 0 012 2v14a2 2 0 01-2 2H6a2 2 0 01-2-2V6a2 2 0 012-2h2"/><path d="M9 12h6M9 16h4"/></svg></div><h3>ClipVault</h3></div>
+          <p class="tagline">Local, private clipboard history for macOS and Windows, with instant search, auto-categorized clips and pinned favorites. Lives in the menu bar or system tray.</p>
+          <div class="chips"><span class="chip">TypeScript</span><span class="chip">Electron</span><span class="chip">SQLite</span></div>
+          <div class="meta" data-meta></div>
+          <div class="links"><a class="btn primary sm" href="https://github.com/ashokexplore/ClipVault/releases/latest" target="_blank" rel="noopener">Download</a><a class="btn sm" href="https://github.com/ashokexplore/ClipVault" target="_blank" rel="noopener">View source</a></div>
+        </article>
+
+        <article class="proj reveal" style="--c:#14b8a6" data-repo="tombstone">
+          <div class="ptitle"><div class="picon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v6c0 1.7 3.6 3 8 3s8-1.3 8-3V5"/><path d="M4 11v6c0 1.7 3.6 3 8 3"/><path d="M16 17l2 2 4-4"/></svg></div><h3>Tombstone</h3><span class="status">Open-source workflow</span></div>
+          <p class="tagline">Finds the database tables, views, indexes and columns nothing uses any more, proves it, then cleans them up safely through dev, UAT and prod with approval gates.</p>
+          <div class="chips"><span class="chip">Python</span><span class="chip">GitHub Actions</span><span class="chip">PostgreSQL</span><span class="chip">Oracle</span></div>
+          <div class="meta" data-meta></div>
+          <div class="links"><a class="btn primary sm" href="https://github.com/ashokexplore/tombstone" target="_blank" rel="noopener">View source</a><a class="btn sm" href="https://github.com/ashokexplore/tombstone/blob/main/demo/README.md" target="_blank" rel="noopener">2-minute demo</a></div>
+        </article>
+
+        <article class="proj reveal" style="--c:#f05d8a" data-repo="video-to-world">
+          <div class="ptitle"><div class="picon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="6" width="14" height="12" rx="2"/><path d="M16 10l6-3v10l-6-3"/></svg></div><h3>Video-to-World</h3><span class="status">AI experiment</span></div>
+          <p class="tagline">Turns a phone video into a toy-brick world, reimagined frame by frame with free local AI. It keeps the original audio and strips location metadata.</p>
+          <div class="chips"><span class="chip">Python</span><span class="chip">PyTorch</span><span class="chip">Diffusers</span><span class="chip">ControlNet</span></div>
+          <div class="meta" data-meta></div>
+          <div class="links"><a class="btn primary sm" href="https://github.com/ashokexplore/video-to-world" target="_blank" rel="noopener">View source</a><a class="btn sm" href="https://github.com/ashokexplore/video-to-world/blob/main/docs/paid-models.md" target="_blank" rel="noopener">Free vs paid models</a></div>
+        </article>
+
+        <article class="proj reveal" style="--c:#22c55e" data-repo="alpaca-multi-strategy-bot">
+          <div class="ptitle"><div class="picon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17l5-5 4 4 8-8"/><path d="M15 8h5v5"/></svg></div><h3>Alpaca Trading Bot</h3><span class="status">Paper trading</span></div>
+          <p class="tagline">Runs several rule-based strategies side by side in separate sub-accounts, each with its own risk controls and a validator that checks whether results come from skill or luck.</p>
+          <div class="chips"><span class="chip">Python</span><span class="chip">pandas</span><span class="chip">alpaca-py</span><span class="chip">NumPy</span></div>
+          <div class="meta" data-meta></div>
+          <div class="links"><a class="btn primary sm" href="https://github.com/ashokexplore/alpaca-multi-strategy-bot" target="_blank" rel="noopener">View source</a><a class="btn sm" href="https://github.com/ashokexplore/alpaca-multi-strategy-bot/blob/main/docs/GETTING_STARTED.md" target="_blank" rel="noopener">Getting started</a></div>
+        </article>
+      </div>
+
+      <div id="more-wrap">
+        <h3>More on GitHub</h3>
+        <div class="work" id="more"></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="approach" class="alt">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div class="kicker mono">// approach</div>
+        <h2 class="title">How I build software</h2>
+        <p>The same principles run through every project.</p>
+      </div>
+      <div class="principles">
+        <div class="principle reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0110 0v4"/></svg></div><h3>Private by design</h3><p>Data stays on your machine. No telemetry, no accounts, no cloud round-trips.</p></div>
+        <div class="principle reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div><h3>Safe by default</h3><p>Preview before change, full undo, and read-only access wherever possible.</p></div>
+        <div class="principle reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg></div><h3>Explainable</h3><p>Clear rules over black boxes. Every result comes with its reason.</p></div>
+        <div class="principle reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg></div><h3>Cross-platform</h3><p>First-class builds for macOS (Apple Silicon and Intel) and Windows.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="stack">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div class="kicker mono">// stack</div>
+        <h2 class="title">Technologies</h2>
+        <p>Tools I use to take projects from idea to signed release.</p>
+      </div>
+      <div class="skills reveal">
+        <div class="skill"><h3>Backend</h3><div class="chips"><span class="chip">Java 21</span><span class="chip">Spring Boot</span><span class="chip">Node.js</span><span class="chip">Express</span><span class="chip">PostgreSQL</span><span class="chip">Flyway</span></div></div>
+        <div class="skill"><h3>Frontend</h3><div class="chips"><span class="chip">TypeScript</span><span class="chip">Angular</span><span class="chip">Material 3</span><span class="chip">SCSS</span></div></div>
+        <div class="skill"><h3>Desktop</h3><div class="chips"><span class="chip">C# / .NET 8</span><span class="chip">Electron</span><span class="chip">SQLite</span><span class="chip">macOS</span><span class="chip">Windows</span></div></div>
+        <div class="skill"><h3>AI &amp; data</h3><div class="chips"><span class="chip">Azure OpenAI</span><span class="chip">Python</span><span class="chip">PyTorch</span><span class="chip">pandas</span></div></div>
+        <div class="skill"><h3>Engineering</h3><div class="chips"><span class="chip">GitHub Actions</span><span class="chip">Docker</span><span class="chip">Kubernetes</span><span class="chip">JUnit 5</span><span class="chip">ArchUnit</span></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact alt" id="contact">
+    <div class="wrap reveal">
+      <div class="kicker mono">// contact</div>
+      <h2 class="title">Let's connect</h2>
+      <p>Interested in a project, want a Transmute demo, have feedback, or want to collaborate? Send a request on GitHub or reach out on LinkedIn.</p>
+      <div class="cta">
+        <a class="btn primary" href="https://github.com/ashokexplore/ashokexplore.github.io/issues/new?template=collaborate.yml" target="_blank" rel="noopener">Send a collaboration request</a>
+        <a class="btn" href="https://www.linkedin.com/in/ashokkumar1983/" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-li"/></svg>Connect on LinkedIn</a>
+        <a class="btn" href="https://github.com/ashokexplore" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-gh"/></svg>Follow on GitHub</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© <span id="year">2026</span> Ashok Kumar Venkatesan</span>
+    <span><a href="https://github.com/ashokexplore" target="_blank" rel="noopener">GitHub</a> · <a href="https://www.linkedin.com/in/ashokkumar1983/" target="_blank" rel="noopener">LinkedIn</a> · ashokexplore.com</span>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  (() => {
+    const el = document.getElementById('rotator');
+    if (!el || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    const words = ['private by design', 'powered by AI', 'easy to trust', 'built for teams', 'cross-platform'];
+    let i = 0;
+    setInterval(() => { i = (i + 1) % words.length; el.classList.remove('swap'); void el.offsetWidth; el.textContent = words[i]; el.classList.add('swap'); }, 2600);
+  })();
+
+  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { threshold: 0.08 });
+  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+
+  // Live GitHub data: language, stars, last update, and any repos not featured above
+  const LANG = { Java: '#b07219', TypeScript: '#3178c6', 'C#': '#178600', JavaScript: '#f1e05a', Python: '#3572A5', HTML: '#e34c26' };
+  const ago = d => { const days = Math.floor((Date.now() - new Date(d)) / 864e5); if (days < 1) return 'today'; if (days < 30) return days + (days === 1 ? ' day ago' : ' days ago'); const m = Math.floor(days / 30); if (m < 12) return m + (m === 1 ? ' month ago' : ' months ago'); const y = Math.floor(m / 12); return y + (y === 1 ? ' year ago' : ' years ago'); };
+  const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const meta = r => `${r.language ? `<span><i class="lang-dot" style="background:${LANG[r.language] || '#8b949e'}"></i>${esc(r.language)}</span>` : ''}<span>★ ${r.stargazers_count}</span><span>Updated ${ago(r.pushed_at)}</span>`;
+  fetch('https://api.github.com/users/ashokexplore/repos?per_page=100&sort=pushed')
+    .then(r => r.ok ? r.json() : Promise.reject())
+    .then(repos => {
+      const skip = new Set(['ashokexplore.github.io', 'ashokexplore', 'ashokexplore.com']);
+      repos = repos.filter(r => !r.fork && !r.archived && !skip.has(r.name.toLowerCase()));
+      document.getElementById('stat-repos').textContent = repos.length;
+      const featured = new Set();
+      document.querySelectorAll('[data-repo]').forEach(card => {
+        const r = repos.find(x => x.name.toLowerCase() === card.dataset.repo.toLowerCase());
+        if (r) { featured.add(r.name); card.querySelector('[data-meta]').innerHTML = meta(r); }
+      });
+      const rest = repos.filter(r => !featured.has(r.name));
+      if (rest.length) {
+        document.getElementById('more').innerHTML = rest.map(r => `<a class="proj" style="--c:var(--accent)" href="${esc(r.html_url)}" target="_blank" rel="noopener"><h3>${esc(r.name)}</h3><p class="tagline">${esc(r.description || 'No description yet.')}</p><div class="meta" style="margin:0">${meta(r)}</div></a>`).join('');
+        document.getElementById('more-wrap').style.display = 'block';
+      }
+    })
+    .catch(() => {});
+</script>
+</body>
+</html>
