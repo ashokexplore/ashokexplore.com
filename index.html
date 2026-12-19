@@ -64,22 +64,25 @@ header.nav{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--b
 @keyframes pulse{70%,100%{box-shadow:0 0 0 8px transparent}}
 .hero-grid{position:relative;z-index:1;display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
 @media(max-width:980px){.hero-grid{grid-template-columns:1fr}}
-h1{font-family:var(--head);font-size:clamp(38px,5.3vw,66px);line-height:1.02;letter-spacing:-.035em;margin:0 0 14px;font-weight:700}
+h1{font-family:var(--head);font-size:clamp(31px,3.9vw,49px);line-height:1.02;letter-spacing:-.035em;margin:0 0 14px;font-weight:700}
 .hello{font:500 14px var(--mono);color:var(--cyan);margin:0 0 6px}
-.hl{display:grid;min-height:2.1em}
+.hl{display:grid;min-height:2.2em}
 .hl .term,.hl .final{grid-area:1/1}
 .hl .term{align-self:center;font:500 .4em/1.5 var(--mono);color:var(--green);white-space:pre;transition:opacity .4s,transform .4s}
 .hl .caret{display:inline-block;width:.55em;height:1.05em;background:var(--green);vertical-align:-.15em;margin-left:2px;animation:blink 1s steps(1) infinite}
 .hl .final{opacity:0;transform:translateY(12px);transition:opacity .6s .1s,transform .6s .1s}
 .hl.done .term{opacity:0;transform:translateY(-12px)}
 .hl.done .final{opacity:1;transform:none}
-.hl .old{position:relative;color:var(--muted);white-space:nowrap}
-.hl .old::after{content:"";position:absolute;left:-3%;right:-3%;top:54%;height:.085em;border-radius:99px;background:var(--rose);transform:scaleX(0);transform-origin:left}
-.hl .old.go::after{animation:strike .45s .25s ease forwards}
-@keyframes strike{to{transform:scaleX(1)}}
-.hl .nw{display:inline-block;white-space:nowrap}
-.hl .nw.sw{animation:swap .55s ease}
 @keyframes swap{0%{opacity:0;transform:translateY(14px);filter:blur(4px)}100%{opacity:1;transform:none;filter:none}}
+.hl .w{display:inline-block;opacity:0;transform:translateY(.45em) rotateX(-60deg);filter:blur(6px);transform-origin:50% 100%}
+.hl.done .w{animation:wordin .7s cubic-bezier(.2,.8,.2,1) forwards;animation-delay:calc(var(--i)*90ms + .15s)}
+@keyframes wordin{to{opacity:1;transform:none;filter:none}}
+.hl .old-era{color:var(--green);font-family:var(--mono);font-weight:600;letter-spacing:-.04em;text-shadow:0 0 18px rgba(52,211,153,.35)}
+.hl .shine{background:linear-gradient(90deg,var(--cyan),var(--violet),#f0abfc,var(--cyan));background-size:300% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 6s linear infinite}
+@keyframes shine{to{background-position:300% 0}}
+.hl .final::after{content:"";display:block;height:3px;width:0;margin-top:.3em;border-radius:99px;background:linear-gradient(90deg,var(--cyan),var(--violet));transition:width 1s cubic-bezier(.2,.8,.2,1) 1s}
+.hl.done .final::after{width:96px}
+@media (prefers-reduced-motion:reduce){.hl .w{opacity:1;transform:none;filter:none}.hl .shine{animation:none}}
 .grad{background:linear-gradient(90deg,var(--cyan),var(--violet));-webkit-background-clip:text;background-clip:text;color:transparent}
 .role{font-family:var(--head);font-size:clamp(18px,2.1vw,23px);font-weight:600;color:var(--text);margin:0 0 20px;letter-spacing:-.01em}
 .role span{color:var(--muted);font-weight:500}
@@ -277,24 +280,16 @@ h2{font-family:var(--head);font-size:clamp(30px,4vw,44px);letter-spacing:-.03em;
 .kit{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
 @media(max-width:900px){.kit{grid-template-columns:1fr 1fr}}
 @media(max-width:600px){.kit{grid-template-columns:1fr}}
-.kc{position:relative;overflow:hidden;padding:20px;border-radius:16px;border:1px solid var(--line);background:linear-gradient(160deg,color-mix(in srgb,var(--c) 8%,var(--card)),var(--card) 60%);transition:border-color .2s,transform .2s}
+.kc{padding:20px;border-radius:16px;border:1px solid var(--line);background:linear-gradient(160deg,color-mix(in srgb,var(--c) 8%,var(--card)),var(--card) 60%);transition:border-color .2s,transform .2s}
 .kc:hover{border-color:var(--c);transform:translateY(-2px)}
-.kc .wm{position:absolute;right:-18px;bottom:-22px;width:130px;height:130px;opacity:.07;pointer-events:none;filter:grayscale(1) brightness(3)}
-.kc .wm svg,.kc .wm b{width:100%;height:100%}
-.kh{display:flex;align-items:center;gap:12px;margin-bottom:14px;position:relative}
-.kl{width:38px;height:38px;border-radius:10px;background:#fff;display:grid;place-items:center;flex-shrink:0;font-style:normal}
-.kl svg{width:22px;height:22px}
-.kh h3{margin:0;font:700 12.5px var(--mono);text-transform:uppercase;letter-spacing:.1em;color:var(--c);flex:1}
-.kh .cnt{font:600 11px var(--mono);color:var(--dim);border:1px solid var(--line);padding:1px 8px;border-radius:999px}
-.tks{display:flex;flex-wrap:wrap;gap:7px;position:relative}
-.tk{display:inline-flex;align-items:center;gap:7px;padding:4px 10px 4px 4px;border-radius:999px;border:1px solid var(--line);background:var(--bg2);font-size:12.5px;color:var(--text);transition:border-color .15s}
-.tk:hover{border-color:var(--c)}
-.ti{width:22px;height:22px;border-radius:50%;background:#fff;display:grid;place-items:center;flex-shrink:0;font-style:normal}
-.ti svg{width:13px;height:13px}
-.ti b{font:800 7.5px var(--mono);letter-spacing:-.02em}
-html.g5250 .ti,html.g5250 .kl{background:#000;border:1px solid var(--line)}
-html.g5250 .ti svg,html.g5250 .kl svg{color:var(--green) !important}
-html.g5250 .ti b{color:var(--green) !important}
+.kc .logos{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
+.kc .lg{width:40px;height:40px;border-radius:10px;background:#fff;display:grid;place-items:center;box-shadow:0 8px 18px -12px rgba(0,0,0,.8);transition:transform .2s}
+.kc:hover .lg{transform:translateY(-2px)}
+.kc .lg svg{width:22px;height:22px}
+.kc h3{margin:0 0 12px;font:700 12.5px var(--mono);text-transform:uppercase;letter-spacing:.1em;color:var(--c)}
+.kc .tags{display:flex;flex-wrap:wrap;gap:6px}
+html.g5250 .kc .lg{background:#000;border:1px solid var(--line)}
+html.g5250 .kc .lg svg{color:var(--green) !important}
 
 /* Credentials */
 .creds{display:grid;grid-template-columns:1.4fr .6fr;gap:20px}
@@ -398,9 +393,9 @@ html.g5250 .sysline{display:block}
       <div class="hero-grid">
         <div>
           <p class="hello mono">// hi, I'm Ashok</p>
-          <h1 id="hero-name" class="hl"><span class="sr">Ashok Kumar Venkatesan: I make legacy systems cloud-native.</span>
+          <h1 id="hero-name" class="hl"><span class="sr">Ashok Kumar Venkatesan: modernizing legacy, building AI agents.</span>
             <span class="term" aria-hidden="true"><span id="typed"></span><span class="caret"></span></span>
-            <span class="final" aria-hidden="true">I make <span class="old" id="w-old">legacy</span><br>systems <span class="grad nw" id="w-new">cloud-native</span>.</span>
+            <span class="final" aria-hidden="true"><span class="w" style="--i:0">Modernizing</span> <span class="w" style="--i:1"><span class="old-era">legacy</span>.</span><br><span class="w" style="--i:2">Building</span> <span class="w" style="--i:3"><span class="grad shine ai">AI&nbsp;agents.</span></span></span>
           </h1>
           <p class="role">Application Solution Architect <span>· Cloud, Data &amp; AI Modernization</span></p>
           <p class="lead">For <b>20+ years</b> I've worked on both sides of enterprise technology: almost two decades writing <b>RPGLE and COBOL on IBM i</b>, and the last decade moving those same systems to <b>Azure, GCP, real-time streaming and agentic AI</b>. I don't just draw the architecture. <b>I build it.</b></p>
@@ -548,12 +543,12 @@ html.g5250 .sysline{display:block}
         <h2 id="kit-h">What I work with</h2>
       </div>
       <div class="kit rv">
-        <div class="kc" style="--c:var(--amber)"><div class="wm" aria-hidden="true"><svg viewBox="0 0 24 24" style="color:#1F70C1"><use href="#t-ibm"/></svg></div><div class="kh"><i class="kl"><svg viewBox="0 0 24 24" style="color:#1F70C1"><use href="#t-ibm"/></svg></i><h3>IBM i / AS400</h3><span class="cnt">10</span></div><div class="tks"><span class="tk"><i class="ti"><b style="color:#b7791f">RPG</b></i>RPGLE · RPG IV · free-format</span><span class="tk"><i class="ti"><b style="color:#b7791f">SQL</b></i>SQLRPGLE</span><span class="tk"><i class="ti"><b style="color:#b7791f">CBL</b></i>COBOL / ILE COBOL</span><span class="tk"><i class="ti"><b style="color:#b7791f">CL</b></i>CL / CLLE</span><span class="tk"><i class="ti"><svg viewBox="0 0 24 24" style="color:#1F70C1"><use href="#t-ibm"/></svg></i>SQL/400 · DB2 for i</span><span class="tk"><i class="ti"><b style="color:#b7791f">2E</b></i>Synon 2E</span><span class="tk"><i class="ti"><svg viewBox="0 0 24 24" style="color:#1F70C1"><use href="#t-ibm"/></svg></i>RDi</span><span class="tk"><i class="ti"><b style="color:#b7791f">Al</b></i>Aldon</span><span class="tk"><i class="ti"><b style="color:#b7791f">XA</b></i>Hawkeye · X-Analysis</span><span class="tk"><i class="ti"><b style="color:#b7791f">VOS</b></i>Stratus VOS COBOL</span></div></div>
-        <div class="kc" style="--c:var(--blue)"><div class="wm" aria-hidden="true"><svg viewBox="0 0 24 24" style="color:#0078D4"><use href="#t-microsoftazure"/></svg></div><div class="kh"><i class="kl"><svg viewBox="0 0 24 24" style="color:#0078D4"><use href="#t-microsoftazure"/></svg></i><h3>Cloud &amp; infrastructure</h3><span class="cnt">8</span></div><div class="tks"><span class="tk"><i class="ti"><svg viewBox="0 0 24 24" style="color:#0078D4"><use href="#t-microsoftazure"/></svg></i>Microsoft Azure</span><span class="tk"><i class="ti"><svg viewBox="0 0 24 24" style="color:#4285F4"><use href="#t-googlecloud"/></svg></i>Google Cloud</span><span class="tk"><i class="ti"><svg viewBox="0 0 24 24" style="color:#326CE5"><use href="#t-kubernetes"/></svg></i>AKS · GKE</span><span class="tk"><i class="ti"><svg viewBox="0 0 24 24" style="color:#0062AD"><use href="#t-azurefunctions"/></svg></i>Azure Functions</span><span class="tk"><i class="ti"><svg viewBox="0 0 24 24" style="color:#0078D4"><use href="#t-microsoftazure"/></svg></i>Logic Apps</span><span class="tk"><i class="ti"><svg viewBox="0 0 24 24" style="color:#4285F4"><use href="#t-googlecloud"/></svg></i>Cloud Run</span><span class="tk"><i class="ti"><svg viewBox="0 0 24 24" style="color:#0078D4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="5" r="2"/><circle cx="5" cy="19" r="2"/><circle cx="19" cy="19" r="2"/><path d="M12 7v5M12 12l-6 5M12 12l6 5"/></svg></i>NSGs · Private Endpoints</span><span class="tk"><i class="ti"><svg viewBox="0 0 24 24" style="color:#0078D4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 018 0v4"/></svg></i>IAM / RBAC</span></div></div>
-        <div class="kc" style="--c:var(--green)"><div class="wm" aria-hidden="true"><svg viewBox="0 0 24 24" style="color:#231F20"><use href="#t-apachekafka"/></svg></div><div class="kh"><i class="kl"><svg viewBox="0 0 24 24" style="color:#231F20"><use href="#t-apachekafka"/></svg></i><h3>Data engineering</h3><span class="cnt">7</span></div><div class="tks"><span class="tk"><i class="ti"><svg viewBox="0 0 24 24" style="color:#231F20"><use href="#t-apachekafka"/></svg></i>Kafka</span><span class="tk"><i class="ti"><svg viewBox="0 0 24 24" style="color:#0078D4"><use href="#t-microsoftazure"/></svg></i>Azure Data Factory</span><span class="tk"><i class="ti"><svg viewBox="0 0 24 24" style="color:#FF3621"><use href="#t-databricks"/></svg></i>Databricks</span><span class="tk"><i class="ti"><svg viewBox="0 0 24 24" style="color:#4285F4"><use href="#t-googledataflow"/></svg></i>Google Dataflow</span><span class="tk"><i class="ti"><svg viewBox="0 0 24 24" style="color:#0078D4"><use href="#t-microsoftazure"/></svg></i>Cosmos DB</span><span class="tk"><i class="ti"><b style="color:#0f766e">{ }</b></i>NoSQL</span><span class="tk"><i class="ti"><svg viewBox="0 0 24 24" style="color:#E2A400"><use href="#t-powerbi"/></svg></i>Power BI</span></div></div>
-        <div class="kc" style="--c:var(--violet)"><div class="wm" aria-hidden="true"><svg viewBox="0 0 24 24" style="color:#1C3C3C"><use href="#t-langchain"/></svg></div><div class="kh"><i class="kl"><svg viewBox="0 0 24 24" style="color:#1C3C3C"><use href="#t-langchain"/></svg></i><h3>AI</h3><span class="cnt">8</span></div><div class="tks"><span class="tk"><i class="ti"><svg viewBox="0 0 24 24" style="color:#111111"><use href="#t-openai"/></svg></i>Azure OpenAI</span><span class="tk"><i class="ti"><svg viewBox="0 0 24 24" style="color:#1C3C3C"><use href="#t-langchain"/></svg></i>LangChain</span><span class="tk"><i class="ti"><svg viewBox="0 0 24 24" style="color:#1C3C3C"><use href="#t-langchain"/></svg></i>LangGraph</span><span class="tk"><i class="ti"><svg viewBox="0 0 24 24" style="color:#111111"><use href="#t-modelcontextprotocol"/></svg></i>Model Context Protocol</span><span class="tk"><i class="ti"><svg viewBox="0 0 24 24" style="color:#7c3aed" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 4a3 3 0 00-3 3 3 3 0 00-2 5 3 3 0 002 5 3 3 0 006 1V4a3 3 0 00-3 0zM15 4a3 3 0 013 3 3 3 0 012 5 3 3 0 01-2 5 3 3 0 01-6 1"/></svg></i>LLMs</span><span class="tk"><i class="ti"><svg viewBox="0 0 24 24" style="color:#7c3aed" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="8" width="16" height="12" rx="3"/><path d="M12 4v4M9 14h.01M15 14h.01"/></svg></i>Agentic AI</span><span class="tk"><i class="ti"><svg viewBox="0 0 24 24" style="color:#3776AB"><use href="#t-python"/></svg></i>Python</span><span class="tk"><i class="ti"><svg viewBox="0 0 24 24" style="color:#EE4C2C"><use href="#t-pytorch"/></svg></i>PyTorch</span></div></div>
-        <div class="kc" style="--c:var(--rose)"><div class="wm" aria-hidden="true"><svg viewBox="0 0 24 24" style="color:#2088FF"><use href="#t-githubactions"/></svg></div><div class="kh"><i class="kl"><svg viewBox="0 0 24 24" style="color:#2088FF"><use href="#t-githubactions"/></svg></i><h3>DevOps &amp; delivery</h3><span class="cnt">10</span></div><div class="tks"><span class="tk"><i class="ti"><svg viewBox="0 0 24 24" style="color:#2088FF"><use href="#t-githubactions"/></svg></i>GitHub Actions</span><span class="tk"><i class="ti"><svg viewBox="0 0 24 24" style="color:#D24939"><use href="#t-jenkins"/></svg></i>Jenkins</span><span class="tk"><i class="ti"><svg viewBox="0 0 24 24" style="color:#2F93E0"><use href="#t-octopusdeploy"/></svg></i>Octopus Deploy</span><span class="tk"><i class="ti"><svg viewBox="0 0 24 24" style="color:#FC6D26"><use href="#t-gitlab"/></svg></i>GitLab</span><span class="tk"><i class="ti"><svg viewBox="0 0 24 24" style="color:#2496ED"><use href="#t-docker"/></svg></i>Docker</span><span class="tk"><i class="ti"><svg viewBox="0 0 24 24" style="color:#40BE46"><use href="#t-jfrog"/></svg></i>JFrog Artifactory</span><span class="tk"><i class="ti"><svg viewBox="0 0 24 24" style="color:#1B1C30"><use href="#t-sonatype"/></svg></i>Nexus</span><span class="tk"><i class="ti"><svg viewBox="0 0 24 24" style="color:#4C4A73"><use href="#t-snyk"/></svg></i>Snyk</span><span class="tk"><i class="ti"><svg viewBox="0 0 24 24" style="color:#ED2E26"><use href="#t-qualys"/></svg></i>Qualys</span><span class="tk"><i class="ti"><svg viewBox="0 0 24 24" style="color:#F05032"><use href="#t-git"/></svg></i>Git</span></div></div>
-        <div class="kc" style="--c:var(--cyan)"><div class="wm" aria-hidden="true"><svg viewBox="0 0 24 24" style="color:#0e7490" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l9 5-9 5-9-5 9-5z"/><path d="M3 13l9 5 9-5"/></svg></div><div class="kh"><i class="kl"><svg viewBox="0 0 24 24" style="color:#0e7490" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l9 5-9 5-9-5 9-5z"/><path d="M3 13l9 5 9-5"/></svg></i><h3>Architecture practice</h3><span class="cnt">6</span></div><div class="tks"><span class="tk"><i class="ti"><svg viewBox="0 0 24 24" style="color:#0e7490" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l9 5-9 5-9-5 9-5z"/><path d="M3 13l9 5 9-5"/></svg></i>Solution & enterprise architecture</span><span class="tk"><i class="ti"><svg viewBox="0 0 24 24" style="color:#0e7490" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg></i>Technical design authority</span><span class="tk"><i class="ti"><svg viewBox="0 0 24 24" style="color:#0e7490" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3"/><path d="M3 20c0-3 3-5 6-5s6 2 6 5"/><circle cx="17" cy="9" r="2.5"/><path d="M16 15c3 0 5 2 5 5"/></svg></i>Architecture review boards</span><span class="tk"><i class="ti"><svg viewBox="0 0 24 24" style="color:#0e7490" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6M10 3v6L4 19a2 2 0 002 3h12a2 2 0 002-3l-6-10V3"/></svg></i>Hands-on POCs</span><span class="tk"><i class="ti"><svg viewBox="0 0 24 24" style="color:#0e7490" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H8l-4 4z"/></svg></i>Mentoring</span><span class="tk"><i class="ti"><svg viewBox="0 0 24 24" style="color:#0e7490" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12a8 8 0 01-14 5M4 12a8 8 0 0114-5"/><path d="M18 3v4h-4M6 21v-4h4"/></svg></i>Agile · Scrum · ITIL</span></div></div>
+        <div class="kc" style="--c:var(--amber)"><div class="logos"><span class="lg" title="IBM i"><svg viewBox="0 0 24 24" style="color:#1F70C1" role="img" aria-label="IBM i"><use href="#t-ibm"/></svg></span></div><h3>IBM i / AS400</h3><div class="tags"><span class="tag">RPGLE · RPG IV · free-format</span><span class="tag">SQLRPGLE</span><span class="tag">COBOL / ILE COBOL</span><span class="tag">CL / CLLE</span><span class="tag">SQL/400 · DB2 for i</span><span class="tag">Synon 2E</span><span class="tag">RDi</span><span class="tag">Aldon</span><span class="tag">Hawkeye · X-Analysis</span><span class="tag">Stratus VOS COBOL</span></div></div>
+        <div class="kc" style="--c:var(--blue)"><div class="logos"><span class="lg" title="Microsoft Azure"><svg viewBox="0 0 24 24" style="color:#0078D4" role="img" aria-label="Microsoft Azure"><use href="#t-microsoftazure"/></svg></span><span class="lg" title="Google Cloud"><svg viewBox="0 0 24 24" style="color:#4285F4" role="img" aria-label="Google Cloud"><use href="#t-googlecloud"/></svg></span><span class="lg" title="Kubernetes"><svg viewBox="0 0 24 24" style="color:#326CE5" role="img" aria-label="Kubernetes"><use href="#t-kubernetes"/></svg></span><span class="lg" title="Azure Functions"><svg viewBox="0 0 24 24" style="color:#0062AD" role="img" aria-label="Azure Functions"><use href="#t-azurefunctions"/></svg></span></div><h3>Cloud &amp; infrastructure</h3><div class="tags"><span class="tag">Microsoft Azure</span><span class="tag">Google Cloud</span><span class="tag">AKS · GKE</span><span class="tag">Azure Functions</span><span class="tag">Logic Apps</span><span class="tag">Cloud Run</span><span class="tag">NSGs · Private Endpoints</span><span class="tag">IAM / RBAC</span></div></div>
+        <div class="kc" style="--c:var(--green)"><div class="logos"><span class="lg" title="Apache Kafka"><svg viewBox="0 0 24 24" style="color:#231F20" role="img" aria-label="Apache Kafka"><use href="#t-apachekafka"/></svg></span><span class="lg" title="Microsoft Azure"><svg viewBox="0 0 24 24" style="color:#0078D4" role="img" aria-label="Microsoft Azure"><use href="#t-microsoftazure"/></svg></span><span class="lg" title="Databricks"><svg viewBox="0 0 24 24" style="color:#FF3621" role="img" aria-label="Databricks"><use href="#t-databricks"/></svg></span><span class="lg" title="Google Dataflow"><svg viewBox="0 0 24 24" style="color:#4285F4" role="img" aria-label="Google Dataflow"><use href="#t-googledataflow"/></svg></span><span class="lg" title="Power BI"><svg viewBox="0 0 24 24" style="color:#E2A400" role="img" aria-label="Power BI"><use href="#t-powerbi"/></svg></span></div><h3>Data engineering</h3><div class="tags"><span class="tag">Kafka</span><span class="tag">Azure Data Factory</span><span class="tag">Databricks</span><span class="tag">Google Dataflow</span><span class="tag">Cosmos DB</span><span class="tag">NoSQL</span><span class="tag">Power BI</span></div></div>
+        <div class="kc" style="--c:var(--violet)"><div class="logos"><span class="lg" title="LangChain"><svg viewBox="0 0 24 24" style="color:#1C3C3C" role="img" aria-label="LangChain"><use href="#t-langchain"/></svg></span><span class="lg" title="OpenAI"><svg viewBox="0 0 24 24" style="color:#111111" role="img" aria-label="OpenAI"><use href="#t-openai"/></svg></span><span class="lg" title="Model Context Protocol"><svg viewBox="0 0 24 24" style="color:#111111" role="img" aria-label="Model Context Protocol"><use href="#t-modelcontextprotocol"/></svg></span><span class="lg" title="Python"><svg viewBox="0 0 24 24" style="color:#3776AB" role="img" aria-label="Python"><use href="#t-python"/></svg></span><span class="lg" title="PyTorch"><svg viewBox="0 0 24 24" style="color:#EE4C2C" role="img" aria-label="PyTorch"><use href="#t-pytorch"/></svg></span></div><h3>AI</h3><div class="tags"><span class="tag">Azure OpenAI</span><span class="tag">LangChain</span><span class="tag">LangGraph</span><span class="tag">Model Context Protocol</span><span class="tag">LLMs</span><span class="tag">Agentic AI</span><span class="tag">Python</span><span class="tag">PyTorch</span></div></div>
+        <div class="kc" style="--c:var(--rose)"><div class="logos"><span class="lg" title="GitHub Actions"><svg viewBox="0 0 24 24" style="color:#2088FF" role="img" aria-label="GitHub Actions"><use href="#t-githubactions"/></svg></span><span class="lg" title="Jenkins"><svg viewBox="0 0 24 24" style="color:#D24939" role="img" aria-label="Jenkins"><use href="#t-jenkins"/></svg></span><span class="lg" title="Octopus Deploy"><svg viewBox="0 0 24 24" style="color:#2F93E0" role="img" aria-label="Octopus Deploy"><use href="#t-octopusdeploy"/></svg></span><span class="lg" title="GitLab"><svg viewBox="0 0 24 24" style="color:#FC6D26" role="img" aria-label="GitLab"><use href="#t-gitlab"/></svg></span><span class="lg" title="Docker"><svg viewBox="0 0 24 24" style="color:#2496ED" role="img" aria-label="Docker"><use href="#t-docker"/></svg></span><span class="lg" title="JFrog"><svg viewBox="0 0 24 24" style="color:#40BE46" role="img" aria-label="JFrog"><use href="#t-jfrog"/></svg></span></div><h3>DevOps &amp; delivery</h3><div class="tags"><span class="tag">GitHub Actions</span><span class="tag">Jenkins</span><span class="tag">Octopus Deploy</span><span class="tag">GitLab</span><span class="tag">Docker</span><span class="tag">JFrog Artifactory</span><span class="tag">Nexus</span><span class="tag">Snyk</span><span class="tag">Qualys</span><span class="tag">Git</span></div></div>
+        <div class="kc" style="--c:var(--cyan)"><div class="logos"><span class="lg"><svg viewBox="0 0 24 24" style="color:#0e7490" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l9 5-9 5-9-5 9-5z"/><path d="M3 13l9 5 9-5"/></svg></span></div><h3>Architecture practice</h3><div class="tags"><span class="tag">Solution & enterprise architecture</span><span class="tag">Technical design authority</span><span class="tag">Architecture review boards</span><span class="tag">Hands-on POCs</span><span class="tag">Mentoring</span><span class="tag">Agile · Scrum · ITIL</span></div></div>
       </div>
     </div>
   </section>
@@ -924,29 +919,16 @@ fetch('https://api.github.com/users/ashokexplore/repos?per_page=100&sort=pushed'
 }).catch(() => {});
 
 
-/* ---------- Hero headline: sign-on, then struck-through headline ---------- */
+/* ---------- Hero headline: sign-on, then the headline ---------- */
 (() => {
   const h = document.getElementById('hero-name'), typed = document.getElementById('typed');
-  const oldW = document.getElementById('w-old'), newW = document.getElementById('w-new');
-  const pairs = [['legacy','cloud-native'],['mainframe','Azure-ready'],['batch','real-time'],['manual','AI-powered']];
-  const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  if (still) { h.classList.add('done'); oldW.classList.add('go'); return; }
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) { h.classList.add('done'); return; }
   const script = ['SIGNON USER(ASHOK)', '\n> STRCLOUD MODE(*MODERNIZE)'];
   let li = 0, ci = 0;
   const tick = () => {
-    if (li >= script.length) { setTimeout(land, 650); return; }
+    if (li >= script.length) { setTimeout(() => h.classList.add('done'), 650); return; }
     typed.textContent += script[li][ci++];
     if (ci >= script[li].length) { li++; ci = 0; setTimeout(tick, 420); } else setTimeout(tick, 42 + Math.random() * 40);
-  };
-  const land = () => {
-    h.classList.add('done'); oldW.classList.add('go');
-    let i = 0;
-    setInterval(() => {
-      i = (i + 1) % pairs.length;
-      oldW.classList.remove('go'); newW.classList.remove('sw'); void oldW.offsetWidth;
-      oldW.textContent = pairs[i][0]; newW.textContent = pairs[i][1];
-      oldW.classList.add('go'); newW.classList.add('sw');
-    }, 3000);
   };
   setTimeout(tick, 350);
 })();
